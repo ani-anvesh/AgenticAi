@@ -1,0 +1,191 @@
+[
+  {
+    "id": "1",
+    "name": "Grilled Chicken Salad",
+    "cuisine": "American",
+    "calories": 350,
+    "ingredients": ["chicken", "lettuce", "tomatoes", "olive oil"],
+    "method": "grilled",
+    "taste": "savory"
+  },
+  {
+    "id": "2",
+    "name": "Margherita Pizza",
+    "cuisine": "Italian",
+    "calories": 500,
+    "ingredients": ["flour", "tomato", "mozzarella", "basil"],
+    "method": "baked",
+    "taste": "savory"
+  },
+  {
+    "id": "3",
+    "name": "Chicken Tikka Masala",
+    "cuisine": "Indian",
+    "calories": 600,
+    "ingredients": ["chicken", "yogurt", "spices", "tomato gravy"],
+    "method": "grilled",
+    "taste": "spicy"
+  },
+  {
+    "id": "4",
+    "name": "Sushi Roll",
+    "cuisine": "Japanese",
+    "calories": 300,
+    "ingredients": ["rice", "nori", "salmon", "avocado"],
+    "method": "raw",
+    "taste": "umami"
+  },
+  {
+    "id": "5",
+    "name": "Beef Tacos",
+    "cuisine": "Mexican",
+    "calories": 450,
+    "ingredients": ["beef", "tortilla", "lettuce", "cheddar"],
+    "method": "pan-fried",
+    "taste": "spicy"
+  },
+  {
+    "id": "6",
+    "name": "Pad Thai",
+    "cuisine": "Thai",
+    "calories": 550,
+    "ingredients": ["rice noodles", "shrimp", "peanuts", "egg"],
+    "method": "stir-fried",
+    "taste": "savory"
+  },
+  {
+    "id": "7",
+    "name": "Falafel Wrap",
+    "cuisine": "Middle Eastern",
+    "calories": 400,
+    "ingredients": ["chickpeas", "tahini", "lettuce", "pita"],
+    "method": "fried",
+    "taste": "savory"
+  },
+  {
+    "id": "8",
+    "name": "Bibimbap",
+    "cuisine": "Korean",
+    "calories": 520,
+    "ingredients": ["rice", "beef", "egg", "vegetables"],
+    "method": "mixed",
+    "taste": "spicy"
+  },
+  {
+    "id": "9",
+    "name": "Vegetable Stir Fry",
+    "cuisine": "Chinese",
+    "calories": 300,
+    "ingredients": ["broccoli", "carrot", "soy sauce", "bell pepper"],
+    "method": "stir-fried",
+    "taste": "savory"
+  },
+  {
+    "id": "10",
+    "name": "French Onion Soup",
+    "cuisine": "French",
+    "calories": 250,
+    "ingredients": ["onions", "beef broth", "cheese", "bread"],
+    "method": "boiled",
+    "taste": "umami"
+  },
+  {
+    "id": "11",
+    "name": "Avocado Toast",
+    "cuisine": "American",
+    "calories": 350,
+    "ingredients": ["bread", "avocado", "lemon", "chili flakes"],
+    "method": "toasted",
+    "taste": "savory"
+  },
+  {
+    "id": "12",
+    "name": "Butter Chicken",
+    "cuisine": "Indian",
+    "calories": 650,
+    "ingredients": ["chicken", "butter", "cream", "tomato"],
+    "method": "pan-fried",
+    "taste": "rich"
+  },
+  {
+    "id": "13",
+    "name": "Greek Salad",
+    "cuisine": "Greek",
+    "calories": 280,
+    "ingredients": ["feta cheese", "cucumber", "tomatoes", "olives"],
+    "method": "raw",
+    "taste": "savory"
+  },
+  {
+    "id": "14",
+    "name": "Penne Alfredo",
+    "cuisine": "Italian",
+    "calories": 620,
+    "ingredients": ["penne", "cream", "parmesan", "garlic"],
+    "method": "boiled",
+    "taste": "rich"
+  },
+  {
+    "id": "15",
+    "name": "Ramen",
+    "cuisine": "Japanese",
+    "calories": 580,
+    "ingredients": ["noodles", "pork", "egg", "miso broth"],
+    "method": "boiled",
+    "taste": "umami"
+  },
+  {
+    "id": "16",
+    "name": "Biryani",
+    "cuisine": "Indian",
+    "calories": 700,
+    "ingredients": ["rice", "mutton", "spices", "yogurt"],
+    "method": "steamed",
+    "taste": "spicy"
+  },
+  {
+    "id": "17",
+    "name": "Shakshuka",
+    "cuisine": "Mediterranean",
+    "calories": 320,
+    "ingredients": ["eggs", "tomato", "bell pepper", "onion"],
+    "method": "poached",
+    "taste": "savory"
+  },
+  {
+    "id": "18",
+    "name": "Caesar Salad",
+    "cuisine": "American",
+    "calories": 330,
+    "ingredients": ["lettuce", "croutons", "parmesan", "anchovy"],
+    "method": "raw",
+    "taste": "savory"
+  },
+  {
+    "id": "19",
+    "name": "Gyoza",
+    "cuisine": "Japanese",
+    "calories": 290,
+    "ingredients": ["pork", "cabbage", "garlic", "soy sauce"],
+    "method": "pan-fried",
+    "taste": "umami"
+  },
+  {
+    "id": "20",
+    "name": "Churros",
+    "cuisine": "Spanish",
+    "calories": 450,
+    "ingredients": ["flour", "sugar", "cinnamon", "oil"],
+    "method": "fried",
+    "taste": "sweet"
+  },
+  {
+    "id": "21",
+    "name": "Tomato Quinoa Bowl",
+    "cuisine": "Mediterranean",
+    "calories": 280,
+    "ingredients": ["quinoa", "tomatoes", "spinach", "lemon", "olive oil"],
+    "method": "boiled",
+    "taste": "fresh and light"
+  }
+]
